@@ -1,0 +1,1 @@
+bm25 is good for semantic search. dense matches the direction and not the term itself. rrf tries to average them out.
